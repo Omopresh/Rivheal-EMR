@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-08T13:40:19 WAT" name="Suite" finished-at="2026-12-08T13:42:25 WAT" duration-ms="126243">
+    <groups>
+    </groups>
+    <test started-at="2026-12-08T13:40:19 WAT" name="Test" finished-at="2026-12-08T13:42:25 WAT" duration-ms="126243">
+      <class name="testCases.TC00_LabTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC00_LabTest@648c94da]" started-at="2026-12-08T13:40:19 WAT" name="setup" finished-at="2026-12-08T13:41:00 WAT" duration-ms="40888" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_labtest()[pri:0, instance:testCases.TC00_LabTest@648c94da]" started-at="2026-12-08T13:41:00 WAT" name="verify_labtest" finished-at="2026-12-08T13:42:22 WAT" duration-ms="81504" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_labtest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC00_LabTest@648c94da]" started-at="2026-12-08T13:42:22 WAT" name="tearDown" finished-at="2026-12-08T13:42:25 WAT" duration-ms="2794" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC00_LabTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>

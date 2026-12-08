@@ -1,0 +1,66 @@
+11:07:22.918 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\KTL-PC-0016-1\OneDrive\seleniumwebdriver\Rivheal\master.xml
+
+11:09:13.015 [main] INFO  testCases.TC002_CreatePatient - **** Finishing TC002_CreatepatientTest ****
+11:10:31.527 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\KTL-PC-0016-1\OneDrive\seleniumwebdriver\Rivheal\master.xml
+
+11:11:15.496 [main] INFO  testCases.TC0003_BookAppointment - Starting TC003_BookappointmentTest ****
+11:11:36.571 [main] INFO  testCases.TC0003_BookAppointment - Login Details
+11:12:00.681 [main] INFO  testCases.TC0003_BookAppointment - Validating AppointmentisBooked
+11:12:03.455 [main] INFO  testCases.TC0003_BookAppointment - *** Finished BookingAppointmentTest ***
+11:13:09.495 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\KTL-PC-0016-1\OneDrive\seleniumwebdriver\Rivheal\master.xml
+
+11:23:17.806 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\KTL-PC-0016-1\OneDrive\seleniumwebdriver\Rivheal\master.xml
+
+11:23:36.751 [main] INFO  testCases.TC005_Checkin - Starting TC005_CheckinTest ****
+11:24:51.315 [main] INFO  testCases.TC005_Checkin - Finishing TC005_BookappointmentTest ****
+11:26:10.094 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\KTL-PC-0016-1\OneDrive\seleniumwebdriver\Rivheal\master.xml
+
+11:27:33.548 [main] INFO  testCases.TC004_Billing - Starting TC004_BillingTest ****
+11:28:18.112 [main] INFO  testCases.TC004_Billing - Finishing TC005_BillingTest ****
+12:39:19.884 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\KTL-PC-0016-1\OneDrive\seleniumwebdriver\Rivheal\master.xml
+
+12:40:57.389 [main] INFO  testCases.TC001_LoginTest - **** Starting TC001_LoginTest ****
+12:41:34.251 [main] INFO  testCases.TC001_LoginTest - **** Finishing  TC001_LoginTest ****
+12:42:51.322 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\KTL-PC-0016-1\OneDrive\seleniumwebdriver\Rivheal\master.xml
+
+12:43:40.585 [main] INFO  testCases.TC00_LabTest - Starting TC007_LabTest ****
+12:47:22.307 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\KTL-PC-0016-1\OneDrive\seleniumwebdriver\Rivheal\master.xml
+
+12:47:40.931 [main] INFO  testCases.TC00_LabTest - Starting TC007_LabTest ****
+13:14:40.588 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\KTL-PC-0016-1\OneDrive\seleniumwebdriver\Rivheal\master.xml
+
+13:14:58.631 [main] INFO  testCases.TC00_LabTest - Starting TC007_LabTest ****
+13:18:59.166 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\KTL-PC-0016-1\OneDrive\seleniumwebdriver\Rivheal\master.xml
+
+13:19:40.105 [main] INFO  testCases.TC00_LabTest - Starting TC007_LabTest ****
+13:26:24.282 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\KTL-PC-0016-1\OneDrive\seleniumwebdriver\Rivheal\master.xml
+
+13:26:41.091 [main] INFO  testCases.TC00_LabTest - Starting TC007_LabTest ****
+13:28:50.450 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\KTL-PC-0016-1\OneDrive\seleniumwebdriver\Rivheal\master.xml
+
+13:29:21.628 [main] INFO  testCases.TC00_LabTest - Starting TC007_LabTest ****
+13:30:46.078 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\KTL-PC-0016-1\OneDrive\seleniumwebdriver\Rivheal\master.xml
+
+13:31:04.460 [main] INFO  testCases.TC00_LabTest - Starting TC007_LabTest ****
+13:35:36.763 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\KTL-PC-0016-1\OneDrive\seleniumwebdriver\Rivheal\master.xml
+
+13:35:57.032 [main] INFO  testCases.TC00_LabTest - Starting TC007_LabTest ****
+13:40:18.988 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\KTL-PC-0016-1\OneDrive\seleniumwebdriver\Rivheal\master.xml
+
+13:41:00.748 [main] INFO  testCases.TC00_LabTest - Starting TC007_LabTest ****
+13:42:22.198 [main] INFO  testCases.TC00_LabTest - Finishing TC007_LabTest ****
